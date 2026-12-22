@@ -1,17 +1,14 @@
 # Tartini AI plugin marketplace for Claude Code
 
-This repository is the Claude Code marketplace `tartini-ai`. It holds one plugin, `tartini`, which connects Claude Code to Tartini AI (GA4 tracking definitions, Measurement Plans and metrics) and to Google's BigQuery MCP. What the plugin does, how to install it, and exactly what it sends, stores and reads are in [plugins/tartini/README.md](plugins/tartini/README.md).
+> **Retired.** Tartini AI Data Agent was retired on 2026-12-21, and the `tartini` plugin no longer works: its server, `mcp.tartini.ai`, is offline. The marketplace `tartini-ai` lists no plugin any more, so the plugin can no longer be installed from it. If you installed it, remove it with `claude plugin uninstall tartini@tartini-ai` and `claude plugin marketplace remove tartini-ai`. The files below are kept for reference only. Questions: hello@tartini.ai.
 
-```bash
-claude plugin marketplace add tartini-ai/claude-plugin
-claude plugin install tartini@tartini-ai
-```
+This repository was the Claude Code marketplace `tartini-ai`. It held one plugin, `tartini`, which connected Claude Code to Tartini AI (GA4 tracking definitions, Measurement Plans and metrics) and to Google's BigQuery MCP. What the plugin did, and exactly what it sent, stored and read, are in [plugins/tartini/README.md](plugins/tartini/README.md).
 
 ## What is here
 
 | Path | What it is |
 | --- | --- |
-| `.claude-plugin/marketplace.json` | The marketplace: its name, its owner and the one plugin entry |
+| `.claude-plugin/marketplace.json` | The marketplace: its name and its owner, with no plugin entry since the retirement |
 | `plugins/tartini/.claude-plugin/plugin.json` | The plugin's manifest |
 | `plugins/tartini/.mcp.json` | The two remote MCP servers: `tartini` and `bigquery` |
 | `plugins/tartini/scripts/gcloud-token` | The `bigquery` server's headersHelper: the Authorization header from `gcloud auth print-access-token` |
